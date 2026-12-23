@@ -1,0 +1,10 @@
+deal_name,company_name,owner,amount,stage,stage_entered_date,created_date,close_date,last_activity_date,next_step,contacts,status,closed_date,lost_reason,contact_name,contact_email,notes
+Deal L012,Practice Account L012,Rep 1,54000,Proposal,2026-01-12,2025-11-20,2026-02-27,2026-01-22,Send revised proposal,3,open,,,Contact L012-1,contact.l012-1@practice-account-l012.example,pricing for 7 depots
+Deal L031,Practice Account L031,Rep 1,36000,Evaluation,2025-12-08,2025-11-02,2026-03-13,2026-01-09,Trial results review,2,open,,,Contact L031-1,contact.l031-1@practice-account-l031.example,trial on two depots
+Deal L057,Practice Account L057,Rep 1,42000,Proposal,2026-01-19,2025-12-01,2026-02-10,2026-01-23,Proposal review with finance,2,open,,,Contact L057-1,contact.l057-1@practice-account-l057.example,proposal sent
+Deal F004,Practice Account F004,Rep 2,22000,Discovery,2026-01-20,2026-01-20,2026-03-31,2026-01-20,Second discovery call,1,open,,,Contact F004-1,contact.f004-1@practice-account-f004.example,engineer first-time fix rate
+Deal F011,Practice Account F011,Rep 2,18000,Proposal,2026-01-05,2025-11-14,2026-01-23,2026-01-26,follow up,2,open,,,Contact F011-1,contact.f011-1@practice-account-f011.example,proposal questions
+Deal F017,Practice Account F017,Rep 2,15000,Evaluation,2026-01-08,2025-12-10,2026-02-13,2026-01-21,,2,open,,,Contact F017-1,contact.f017-1@practice-account-f017.example,integration with their job system
+Deal W003,Practice Account W003,Founder,60000,Negotiation,2026-01-22,2025-10-15,2026-02-20,2026-01-22,Contract redlines,4,open,,,Contact W003-1,contact.w003-1@practice-account-w003.example,contract terms
+Deal W006,Practice Account W006,Rep 2,30000,Evaluation,2026-01-14,2025-12-18,2026-03-20,2026-01-16,Trial review on 2026-02-06,2,open,,,Contact W006-1,contact.w006-1@practice-account-w006.example,trial set-up
+Deal W014,Practice Account W014,Founder,35000,Negotiation,2026-01-19,2025-10-01,2026-01-30,2026-01-26,Signature,3,open,,,Contact W014-1,contact.w014-1@practice-account-w014.example,contract sent

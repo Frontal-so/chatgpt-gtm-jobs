@@ -1,0 +1,29 @@
+company,domain,industry,employees,revenue_gbp,sites,country,ownership
+Practice Account L061,practice-account-l061.example,logistics and transport,620,125000000,12,United Kingdom,private
+Practice Account L010,practice-account-l010.example,logistics and transport,600,35000000,6,United Kingdom,private
+Practice Account W040,practice-account-w040.example,wholesale distribution,1120,80000000,6,United Kingdom,private
+Practice Account F010,practice-account-f010.example,field services,300,35000000,6,United Kingdom,private
+Practice Account F012,practice-account-f012.example,field services,320,65000000,6,Ireland,private
+Practice Account F005,practice-account-f005.example,field services,320,95000000,12,United Kingdom,private
+Practice Account L003,practice-account-l003.example,logistics and transport,600,65000000,12,United Kingdom,private
+Practice Account L001,practice-account-l001.example,logistics and transport,580,35000000,12,United Kingdom,private
+Practice Account F001,practice-account-f001.example,field services,280,35000000,12,United Kingdom,private
+Practice Account W033,practice-account-w033.example,wholesale distribution,1120,110000000,12,United Kingdom,private
+Practice Account F014,practice-account-f014.example,field services,270,95000000,,United Kingdom,private
+Practice Account W042,practice-account-w042.example,wholesale distribution,1070,110000000,6,Ireland,private
+Practice Account L007,practice-account-l007.example,logistics and transport,220,,3,United Kingdom,listed
+Practice Account F006,practice-account-f006.example,field services,120,8000000,3,Ireland,listed
+Practice Account L066,practice-account-l066.example,logistics and transport,220,8000000,3,Ireland,listed
+Practice Account W036,practice-account-w036.example,wholesale distribution,220,8000000,3,Ireland,listed
+Practice Account W203,practice-account-w203.example,wholesale distribution,180,,2,United Kingdom,listed
+Practice Account W047,practice-account-w047.example,wholesale distribution,220,,3,United Kingdom,listed
+Practice Account L057,practice-account-l057.example,logistics and transport,220,,3,United Kingdom,listed
+Practice Account L044,practice-account-l044.example,logistics and transport,590,140000000,6,United Kingdom,private
+Practice Customer C09,practice-customer-c09.example,logistics and transport,450,60000000,9,United Kingdom,private
+Practice Account W019,practice-account-w019.example,staffing agency,1100,30000000,4,United Kingdom,private
+Practice Account L008,practice-account-l008.example,logistics and transport,1060,9000000,1,United Kingdom,listed
+Practice Account L009,practice-account-l009.example,logistics and transport,40,3000000,1,United Kingdom,private
+Practice Account W201,practice-account-w201.example,wholesale distribution,2600,310000000,14,United Kingdom,listed
+Practice Account L202,practice-account-l202.example,logistics and transport,450,40000000,5,Netherlands,private
+Practice Competitor 1,practice-competitor-1.example,software,150,12000000,2,United Kingdom,private
+Practice Council P201,practice-council-p201.example,public body,900,,8,United Kingdom,public

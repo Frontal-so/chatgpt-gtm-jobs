@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+Thumbs.db
+*.zip
+
+# your own company profile and exports, if you keep them inside a copy of this kit
+private/

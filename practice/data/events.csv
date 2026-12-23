@@ -1,0 +1,14 @@
+company,domain,type,occurred_on,headline,amount,source_url,found_on
+Practice Account W047,practice-account-w047.example,layoff,2026-01-08,Practice Account W047 confirms 40 warehouse roles will go after losing a contract.,,https://practice-account-w047.example/news/2026-01-09-layoff,2026-01-09
+Practice Account W047,practice-account-w047.example,hiring,2026-01-19,Practice Account W047 lists two open roles for planners at its northern depot.,,https://practice-account-w047.example/news/2026-01-20-hiring,2026-01-20
+Practice Account L061,practice-account-l061.example,new leader,2025-12-01,"Practice Account L061 names a new Operations Director, in post from 1 December.",,https://practice-account-l061.example/news/2025-12-03-new-leader,2025-12-03
+Practice Account L061,practice-account-l061.example,hiring,2026-01-21,Practice Account L061 lists three open roles for transport planners.,,https://practice-account-l061.example/news/2026-01-22-hiring,2026-01-22
+Practice Account L010,practice-account-l010.example,new leader,2026-01-12,"Practice Account L010 names a new Head of Operations, in post from 12 January.",,https://practice-account-l010.example/news/2026-01-14-new-leader,2026-01-14
+Practice Account W040,practice-account-w040.example,expansion,2026-01-20,"Practice Account W040 opens a new distribution depot, its seventh site.",,https://practice-account-w040.example/news/2026-01-21-new-depot,2026-01-21
+Practice Account F010,practice-account-f010.example,expansion,,Practice Account F010 opens a new regional service hub (date not given on the page).,,https://practice-account-f010.example/news/2026-01-22-service-hub,2026-01-22
+Practice Account F012,practice-account-f012.example,hiring,2026-01-26,Practice Account F012 lists three open roles for service planners and dispatchers.,,https://practice-account-f012.example/news/2026-01-27-hiring,2026-01-27
+Practice Account F005,practice-account-f005.example,funding,2025-12-10,Practice Account F005 takes new investment to grow its service teams in the north.,4000000,https://practice-account-f005.example/news/2025-12-11-funding,2025-12-11
+Practice Account L003,practice-account-l003.example,hiring,2026-01-05,Practice Account L003 lists one open role for a transport planner.,,https://practice-account-l003.example/news/2026-01-06-hiring,2026-01-06
+Practice Account W033,practice-account-w033.example,award,2026-01-15,Practice Account W033 wins a regional award for its apprentice scheme.,,https://practice-account-w033.example/news/2026-01-16-award,2026-01-16
+Practice Account L057,practice-account-l057.example,new leader,2026-01-21,Practice Account L057 names a new Operations Director.,,https://practice-account-l057.example/news/2026-01-22-new-leader,2026-01-22
+Practice Account W019,practice-account-w019.example,hiring,2026-01-27,Practice Account W019 lists five open roles for dispatchers for its clients.,,https://practice-account-w019.example/news/2026-01-28-hiring,2026-01-28

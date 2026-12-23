@@ -1,0 +1,4 @@
+meeting_id,company_name,contact_name,contact_title,email,attendees,meeting_type,campaign_id,booked_on,meeting_date,meeting_time,status
+M01,Practice Account W031,Contact W031-1,Head of Logistics,contact.w031-1@practice-account-w031.example,Contact W031-1 (Head of Logistics); Practice owner,discovery,,2026-01-15,2026-02-04,10:00,booked
+M02,Practice Account L044,Contact L044-1,Head of Operations,contact.l044-1@practice-account-l044.example,Contact L044-1 (Head of Operations); Rep 1,discovery,C1,2026-01-28,2026-02-03,14:00,booked
+M03,Practice Account W027,Contact W027-1,Head of Logistics,contact.w027-1@practice-account-w027.example,Contact W027-1 (Head of Logistics); Practice owner,discovery,C3,2026-01-30,2026-02-04,15:00,booked

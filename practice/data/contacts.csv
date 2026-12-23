@@ -1,0 +1,19 @@
+company,domain,name,title,email,last_verified,source
+Practice Account L061,practice-account-l061.example,Contact L061-1,Head of Transport,contact.l061-1@practice-account-l061.example,2026-01-22,practice owner's contact export
+Practice Account L061,practice-account-l061.example,Contact L061-2,Operations Director,contact.l061-2@practice-account-l061.example,2026-01-15,practice owner's contact export
+Practice Account L061,practice-account-l061.example,Contact L061-2,Ops Director,Contact.L061-2@Practice-Account-L061.example,2025-11-30,"trade fair list, 2025"
+Practice Account L061,practice-account-l061.example,Contact L061-3,Transport Coordinator,contact.l061-3@practice-account-l061.example,2026-01-15,practice owner's contact export
+Practice Account L010,practice-account-l010.example,Contact L010-1,Head of Operations,contact.l010-1@practice-account-l010.example,,"added by hand, 14 January 2026"
+Practice Account L010,practice-account-l010.example,Contact L010-2,Transport Manager,contact.l010-2@practice-account-l010.example,2025-12-20,practice owner's contact export
+Practice Account L010,practice-account-l010.example,Contact L010-3,Head of IT,contact.l010-3@practice-account-l010.example,2025-12-24,practice owner's contact export
+Practice Account W040,practice-account-w040.example,Contact W040-1,Head of Transport,contact.w040-1@practice-account-w040.example,2026-01-21,practice owner's contact export
+Practice Account W040,practice-account-w040.example,Contact W040-2,Account Manager,contact.w040-2@practice-account-w040.example,2026-01-21,practice owner's contact export
+Practice Account W040,practice-account-w040.example,Contact W040-3,Operations Director,,2026-01-21,practice owner's contact export
+Practice Account F010,practice-account-f010.example,Contact F010-1,Head of Service,contact.f010-1@practice-account-f010.example,2026-01-23,practice owner's contact export
+Practice Account F010,practice-account-f010.example,Contact F010-1,Head of Service,f010-1@practice-account-f010.example,2025-10-02,"trade fair list, 2025"
+Practice Account F010,practice-account-f010.example,Contact F010-2,Service Manager,contact.f010-2@practice-account-f010.example,2026-01-23,practice owner's contact export
+Practice Account F012,practice-account-f012.example,Contact F012-1,Operations Manager,contact.f012-1@practice-account-f012.example,2026-01-27,practice owner's contact export
+Practice Account F012,practice-account-f012.example,Contact F012-2,Head of Service,contact.f012-2@practice-account-f012.example,2026-01-27,practice owner's contact export
+Practice Account F012,practice-account-f012.example,Contact F012-3,Managing Director,contact.f012-3@practice-account-f012.example,2026-01-27,practice owner's contact export
+Practice Account F005,practice-account-f005.example,Contact F005-1,Head of Service,contact.f005-1@practice-account-f005.example,2026-01-10,practice owner's contact export
+Practice Account W047,practice-account-w047.example,Contact W047-1,Head of Transport,contact.w047-1@practice-account-w047.example,2026-01-12,practice owner's contact export
