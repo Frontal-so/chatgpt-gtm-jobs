@@ -39,7 +39,7 @@ After every sales call, the same day, while the notes are fresh: before the foll
 1. **The review:** the six fields (points with quotes, confidence, gap), the conflicts, the lines that matter, the deal read, five questions.
 2. **The follow-up:** A, B and C, each with its subject and when it is best.
 3. **CRM updates to consider**, as a list.
-4. **For Job 10:** the lines that matter, with names and companies removed.
+4. **For Job 09:** the lines that matter, with names and companies removed.
 
 ## Checks before anything reaches a buyer
 
@@ -53,8 +53,8 @@ After every sales call, the same day, while the notes are fresh: before the foll
 ## Hands to
 
 - **The reader's inbox:** the follow-up, sent by the reader.
-- **08:** the CRM updates, on Monday's change list.
-- **10:** the lines that matter, without names.
+- **01:** the CRM updates, on Monday's change list.
+- **09:** the lines that matter, without names.
 - **06:** the next call's prep starts from the five questions.
 
 ## Try it on the practice company

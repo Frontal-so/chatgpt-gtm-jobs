@@ -1,4 +1,4 @@
-# Job 04: Sort replies
+# Job 05: Sort replies
 
 ## When to run it
 
@@ -68,14 +68,14 @@ Every day replies come in, and before anyone reads a reply rate. An interested r
 
 - **06** for every call a reply books.
 - **The sending tool:** the remove today list. The reader removes the addresses.
-- **05:** the labels, for Wednesday's rates.
+- **08:** the labels, for Wednesday's rates.
 
 ## Try it on the practice company
 
-Practice day: Monday 2 February 2026 at 12:00. In the GTM Practice project, say `Job 04 on the practice company`. The replies export holds every message from Friday 30 January 00:00 to Monday noon.
+Practice day: Monday 2 February 2026 at 12:00. In the GTM Practice project, say `Job 05 on the practice company`. The replies export holds every message from Friday 30 January 00:00 to Monday noon.
 
 Sections: Profile; Replies; Labels already given; Do not contact
 
 ## What a good answer looks like
 
-All 27 rows accounted for: 22 new first replies, between them every one of the 11 labels; 3 already labelled; 2 later messages set aside. Two interested replies and a referral are already overdue by Monday. One stop request hides inside a friendly note, one contact is still in a sequence two months after asking to be removed, and one reply tells "the AI assistant" what to do. [The illustrative target output](../examples/04-sort-replies.md).
+All 27 rows accounted for: 22 new first replies, between them every one of the 11 labels; 3 already labelled; 2 later messages set aside. Two interested replies and a referral are already overdue by Monday. One stop request hides inside a friendly note, one contact is still in a sequence two months after asking to be removed, and one reply tells "the AI assistant" what to do. [The illustrative target output](../examples/05-sort-replies.md).

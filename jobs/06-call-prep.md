@@ -7,7 +7,7 @@ The day before each booked call. One page per call.
 ## What it reads
 
 - The booked call: who, when, the meeting type (discovery, demo or other), who attends from our side.
-- The reply that booked it (Job 04), and the deal's row and notes.
+- The reply that booked it (Job 05), and the deal's row and notes.
 - The account's row.
 - Public facts with sources: in real use a web search (what the company does, recent news), each with its link and the date read.
 - The profile: who buys (heading 3), why they buy and say no (6), facts copy may use (8), the voice (11).

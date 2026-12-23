@@ -31,9 +31,9 @@ OpenAI's advice for Computer Use: give ChatGPT one clear target app or flow at a
 
 Ours: sign in to the app yourself before you start, and never type a password into the chat. Stay at the screen for the whole run.
 
-## Hand-over 1: the remove list (after Job 04)
+## Hand-over 1: the remove list (after Job 05)
 
-Copy Job 04's "Remove today" list from your GTM project chat. Open your sending tool and sign in. Then, with computer use on, say:
+Copy Job 05's "Remove today" list from your GTM project chat. Open your sending tool and sign in. Then, with computer use on, say:
 
 > In [your sending tool], open on my screen, take each address on this list out of every active sequence or campaign. Do only this list.
 > First, show me the list back and wait for my yes.
@@ -43,9 +43,9 @@ Copy Job 04's "Remove today" list from your GTM project chat. Open your sending 
 
 Then check each address yourself in the sending tool.
 
-## Hand-over 2: the CRM change list (after Job 08)
+## Hand-over 2: the CRM change list (after Job 01)
 
-Approve Job 08's change list (or Friday's joined list) first. Copy only the changes you approved, and leave out any line whose new value is still in [brackets] or starts with "check": those are yours to settle. Open your CRM and sign in. Then say:
+Approve Job 01's change list (or Friday's joined list) first. Copy only the changes you approved, and leave out any line whose new value is still in [brackets] or starts with "check": those are yours to settle. Open your CRM and sign in. Then say:
 
 > In [your CRM], open on my screen, apply these approved changes one at a time. Do only this list.
 > First, show me the list back and wait for my yes.

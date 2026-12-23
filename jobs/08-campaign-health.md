@@ -1,4 +1,4 @@
-# Job 05: Campaign health
+# Job 08: Campaign health
 
 ## When to run it
 
@@ -7,7 +7,7 @@ Wednesday, once a week, on full 7-day windows. Never on one day's numbers.
 ## What it reads
 
 - The sending tool's export, per campaign per day: sent, bounced, opted out, for at least the 14 days before today.
-- The reply labels per campaign from Job 04: first replies by label to date and in the last 7 days, and what still waits on a person.
+- The reply labels per campaign from Job 05: first replies by label to date and in the last 7 days, and what still waits on a person.
 - The meetings booked, with the campaign each came from.
 - The reader's baseline per campaign, if they set one.
 
@@ -41,16 +41,16 @@ Wednesday, once a week, on full 7-day windows. Never on one day's numbers.
 ## Hands to
 
 - **The reader:** the stop and pause questions, today.
-- **02 next Monday:** the lists to re-verify.
-- **03 next Monday:** the copy to fix.
-- **04:** the replies still waiting.
+- **03 next Monday:** the lists to re-verify.
+- **04 next Monday:** the copy to fix.
+- **05:** the replies still waiting.
 
 ## Try it on the practice company
 
-Practice day: Wednesday 4 February 2026. The window is 28 January to 3 February, against 21 to 27 January. In the GTM Practice project, say `Job 05 on the practice company`.
+Practice day: Wednesday 4 February 2026. The window is 28 January to 3 February, against 21 to 27 January. In the GTM Practice project, say `Job 08 on the practice company`.
 
 Sections: Profile; Campaign sends; Reply labels by campaign; Meetings booked
 
 ## What a good answer looks like
 
-C1 at 5.49% bounces on 273 sends, up from 4.55%: a stop to ask today, and a positive rate of 0.78% on 511 sends to fix when it restarts. C2 at 3.00%, up from 1.25%: a pause to ask, and 2 replies on 280 sends flagged. C3 and C3B healthy, each under 500 sends, so their positive rates are reported, not judged. Meetings M02 (C1) and M03 (C3); three replies still wait on a person. [The illustrative target output](../examples/05-campaign-health.md).
+C1 at 5.49% bounces on 273 sends, up from 4.55%: a stop to ask today, and a positive rate of 0.78% on 511 sends to fix when it restarts. C2 at 3.00%, up from 1.25%: a pause to ask, and 2 replies on 280 sends flagged. C3 and C3B healthy, each under 500 sends, so their positive rates are reported, not judged. Meetings M02 (C1) and M03 (C3); three replies still wait on a person. [The illustrative target output](../examples/08-campaign-health.md).

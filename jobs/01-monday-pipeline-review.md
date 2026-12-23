@@ -1,4 +1,4 @@
-# Job 08: Monday pipeline review
+# Job 01: Monday pipeline review
 
 ## When to run it
 
@@ -58,15 +58,15 @@ Every Monday morning, first, before the week's outbound. It reads; it changes no
 
 - **The reader and the owners:** the moves.
 - **The CRM:** the change list, applied by the reader.
-- **09:** deals lost.
+- **10:** deals lost.
 - **06:** calls the moves set up.
 
 ## Try it on the practice company
 
-Practice day: Monday 2 February 2026. In the GTM Practice project, say `Job 08 on the practice company`. No Job 07 updates yet: the week's first call is on Tuesday.
+Practice day: Monday 2 February 2026. In the GTM Practice project, say `Job 01 on the practice company`. No Job 07 updates yet: the week's first call is on Tuesday.
 
 Sections: Profile; Deals; Deals last week
 
 ## What a good answer looks like
 
-Open value 298,000 in 9 deals, weighted 124,150 with the profile's probabilities, coverage not available (no quota). Two Red (L031, quiet 24 days and parked; F011, close date passed with "follow up" as its plan) and four Yellow (F004 and L044 on one thread, F017 with no next step, W006 quiet 17 days): 148,000 at risk. W014 won since last week, L044 new, L012 down from 54,000 to 48,000, F011's close date moved and passed again. [The illustrative target output](../examples/08-monday-pipeline-review.md).
+Open value 298,000 in 9 deals, weighted 124,150 with the profile's probabilities, coverage not available (no quota). Two Red (L031, quiet 24 days and parked; F011, close date passed with "follow up" as its plan) and four Yellow (F004 and L044 on one thread, F017 with no next step, W006 quiet 17 days): 148,000 at risk. W014 won since last week, L044 new, L012 down from 54,000 to 48,000, F011's close date moved and passed again. [The illustrative target output](../examples/01-monday-pipeline-review.md).

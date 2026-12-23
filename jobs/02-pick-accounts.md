@@ -1,8 +1,8 @@
-# Job 01: Pick this week's accounts
+# Job 02: Pick this week's accounts
 
 ## When to run it
 
-Monday, after Job 08, before anyone looks up a contact or writes a line. Fit and timing are scored apart, so a strong fit with nothing new this week stays warm and is not this week's send.
+Monday, after Job 01, before anyone looks up a contact or writes a line. Fit and timing are scored apart, so a strong fit with nothing new this week stays warm and is not this week's send.
 
 ## What it reads
 
@@ -46,19 +46,19 @@ Monday, after Job 08, before anyone looks up a contact or writes a line. Fit and
 - Every trigger has a date and a link, its age is shown, and nothing past its window counts.
 - Every score shows its parts; no unknown scored zero.
 - Each working theory is labelled a theory; every fact about a real company has its link.
-- No contact was looked up and nobody was written to: that starts in Job 02.
+- No contact was looked up and nobody was written to: that starts in Job 03.
 
 ## Hands to
 
-- **02:** the act-now accounts, with the title that owns each one.
-- **03:** the why-now cards.
+- **03:** the act-now accounts, with the title that owns each one.
+- **04:** the why-now cards.
 
 ## Try it on the practice company
 
-Practice day: Monday 2 February 2026. In the GTM Practice project, say `Job 01 on the practice company`. In practice the events come from the Events section, not a web search.
+Practice day: Monday 2 February 2026. In the GTM Practice project, say `Job 02 on the practice company`. In practice the events come from the Events section, not a web search.
 
 Sections: Profile; Accounts; Events; Do not contact
 
 ## What a good answer looks like
 
-28 accounts: 5 act now (L061, W040, F010, F012, L010), 12 keep warm, 11 out. L061's new leader is stale at 63 days but its three planner roles are fresh; F005's funding is past 45 days; W033's award is not a trigger; W047's layoff holds it to 8 April whatever its new roles say; L057 and W019 have fresh triggers but are out (an open deal; a staffing agency). [The illustrative target output](../examples/01-pick-accounts.md).
+28 accounts: 5 act now (L061, W040, F010, F012, L010), 12 keep warm, 11 out. L061's new leader is stale at 63 days but its three planner roles are fresh; F005's funding is past 45 days; W033's award is not a trigger; W047's layoff holds it to 8 April whatever its new roles say; L057 and W019 have fresh triggers but are out (an open deal; a staffing agency). [The illustrative target output](../examples/02-pick-accounts.md).

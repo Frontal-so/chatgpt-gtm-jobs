@@ -18,10 +18,10 @@ Two projects: a practice one to see the jobs work on a made-up company, then you
 2. **Paste the instructions.** Open the project, select the more options menu (•••) in the upper-right corner, then **Project settings**. Paste all of `instructions.txt` into the **Instructions** field.
 3. **Add two files.** Upload `gtm-jobs.md` and `practice-company.md` to the project.
 4. **Run the three core jobs.** Start a chat in the project and say, one at a time:
-   - `Job 04 on the practice company` (sort the replies, Monday 2 February 2026)
+   - `Job 01 on the practice company` (the Monday pipeline review, Monday 2 February 2026)
+   - `Job 05 on the practice company` (sort the replies, 2 February)
    - `Job 07 on the practice company` (review the call at Practice Account L044, Tuesday 3 February)
-   - `Job 08 on the practice company` (the Monday pipeline review, 2 February)
-5. **Compare** each answer with what a good one looks like: [04](../examples/04-sort-replies.md), [07](../examples/07-call-review-and-follow-up.md), [08](../examples/08-monday-pipeline-review.md). Those are written by Frontal as targets, not produced by ChatGPT. Then try any other job the same way.
+5. **Compare** each answer with what a good one looks like: [01](../examples/01-monday-pipeline-review.md), [05](../examples/05-sort-replies.md), [07](../examples/07-call-review-and-follow-up.md). Those are written by Frontal as targets, not produced by ChatGPT. Then try any other job the same way.
 
 Every practice answer starts with "Practice:". The practice company lives in its own project. On default memory, OpenAI says a project's chats can reference conversations in other projects unless the other project uses project-only memory: that is why step 1 picks it.
 
@@ -51,7 +51,7 @@ Share the project: open it, select **Share**, enter a name, email address or gro
 
 ## When something goes wrong
 
-- **ChatGPT skipped a step or changed the output.** Say `Follow every step of Job 04`. If it still drifts, open [`gtm-jobs.md`](../chatgpt/gtm-jobs.md), copy that job's section and paste it into the chat with your export.
+- **ChatGPT skipped a step or changed the output.** Say `Follow every step of Job 05`. If it still drifts, open [`gtm-jobs.md`](../chatgpt/gtm-jobs.md), copy that job's section and paste it into the chat with your export.
 - **It used today's date on the practice company.** Say `Use the practice day, Monday 2 February 2026`.
 - **It asks for your profile in every chat.** Check the profile is in the project's files, not only in a chat.
 - **A fact has no link.** Ask `What is the source for that?` No source means it does not go to a buyer.

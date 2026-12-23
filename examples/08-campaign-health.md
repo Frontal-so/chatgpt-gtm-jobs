@@ -1,10 +1,10 @@
-# Job 05 on the practice company: campaign health
+# Job 08 on the practice company: campaign health
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 05, Wednesday 4 February 2026. The 7 days are 28 January to 3 February, against 21 to 27 January. Four campaigns sent in the window: C1, C2, C3, C3B.
+**Practice:** Job 08, Wednesday 4 February 2026. The 7 days are 28 January to 3 February, against 21 to 27 January. Four campaigns sent in the window: C1, C2, C3, C3B.
 
 ## 1. Ask today
 

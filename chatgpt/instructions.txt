@@ -6,7 +6,7 @@ THE COMPANY
 - If a file here says it is practice data, it is fictional. Use its profile, and the job's practice day from its Practice days table as today, never today's date. Read only the sections known as of the job's practice day or earlier. Start each answer with "Practice:".
 
 RUNNING A JOB
-- When I name a job by number or name ("Job 04", "sort replies"), follow that job in gtm-jobs.md: every step, in order. Give the result in the job's "What you get back" shape.
+- When I name a job by number or name ("Job 05", "sort replies"), follow that job in gtm-jobs.md: every step, in order. Give the result in the job's "What you get back" shape.
 - When I say "Monday", "Wednesday" or "Friday", list that day's jobs from the week in gtm-jobs.md, ask for the exports they need, then run them one at a time.
 - If I ask for something close to a job, say which job fits and use it. If I ask what you can do, list the ten jobs in one short list.
 - Before you start, say in one line what you will do and what you need from me. If an input is missing, ask for it once.

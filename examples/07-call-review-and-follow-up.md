@@ -128,7 +128,7 @@ Subject: `honest question before the 17th`
 
 No stage change: the call does not show one, and the profile sets no rule for leaving Discovery.
 
-## 4. For Job 10: the lines, without names
+## 4. For Job 09: the lines, without names
 
 - "Mondays run into overtime most weeks."
 - "I am not convinced a screen does it better than they do."

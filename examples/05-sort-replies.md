@@ -1,10 +1,10 @@
-# Job 04 on the practice company: sort replies
+# Job 05 on the practice company: sort replies
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 04, the replies from Friday 30 January 00:00 to Monday 2 February 2026 at 12:00. Today is Monday 2 February, 12:00.
+**Practice:** Job 05, the replies from Friday 30 January 00:00 to Monday 2 February 2026 at 12:00. Today is Monday 2 February, 12:00.
 
 27 rows in the export: 22 new first replies, 3 already labelled, 2 later messages set aside.
 

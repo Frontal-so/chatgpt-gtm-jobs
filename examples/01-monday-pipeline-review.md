@@ -1,10 +1,10 @@
-# Job 08 on the practice company: Monday pipeline review
+# Job 01 on the practice company: Monday pipeline review
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 08, the pipeline as of Monday 2 February 2026, against last Monday's export (26 January). Settings from the profile: four stages with usual days 14, 21, 14 and 10; the profile's win probabilities; no quota set; Frontal's default limits.
+**Practice:** Job 01, the pipeline as of Monday 2 February 2026, against last Monday's export (26 January). Settings from the profile: four stages with usual days 14, 21, 14 and 10; the profile's win probabilities; no quota set; Frontal's default limits.
 
 ## 1. The headline figures
 

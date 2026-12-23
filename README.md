@@ -38,7 +38,7 @@ You may already ask ChatGPT for a follow-up email or a call prep. This kit joins
 
 1. **Get the files.** On this page, select the green **Code** button, then **Download ZIP**. You need the three files in [`chatgpt/`](chatgpt): the instructions, the jobs, and the practice company.
 2. **Make a project called `GTM Practice`** in ChatGPT. If you are offered a memory setting, choose project-only memory, so the practice company stays apart from your other chats. Paste [`instructions.txt`](chatgpt/instructions.txt) into the project's instructions, then upload [`gtm-jobs.md`](chatgpt/gtm-jobs.md) and [`practice-company.md`](chatgpt/practice-company.md).
-3. **Run the three jobs below** on the practice week: say `Job 04 on the practice company`, then `Job 07`, then `Job 08`. Compare each answer with Frontal's target output and its checks.
+3. **Run the three jobs below** on the practice week: say `Job 01 on the practice company`, then `Job 05`, then `Job 07`. Compare each answer with Frontal's target output and its checks.
 4. **Make your own project called `GTM`**, with the same instructions and `gtm-jobs.md` only. Say `Set up my company profile`: ChatGPT reads your website, asks what it cannot find, and drafts the profile every job reads. Then say `Monday`.
 
 Every click, with ChatGPT's menu names: [the setup page](setup/README.md). On the Free plan, OpenAI allows 3 uploads a day and 5 files per project: your own project may wait until the next day, and each export you upload to a chat counts toward the 3, so paste small exports into the chat as text or run the day's jobs over two days.
@@ -49,11 +49,11 @@ Say a day in your GTM project and ChatGPT lists that day's jobs, asks once for t
 
 | When | Jobs | What you are left with |
 |---|---|---|
-| **Monday** | 08, then 01, 02, 03 | open value, value at risk, movement since last week, three moves with owners and dates; this week's send-ready list and first emails |
-| **Every day** | 04; 06 the day before each call; 07 after each call | what is due today and by when; one page per call; the follow-up drafts |
-| **Wednesday** | 05 | bounce rate and positive reply rate per campaign, meetings booked, one keep, fix or stop question per campaign |
-| **Friday** | the sweep; the week's CRM change list; 10 if you want it | nothing left waiting; one CRM change list ready for you to apply |
-| **First Monday of the month** | 09 | the lost deals worth a note |
+| **Monday** | 01, then 02, 03, 04 | open value, value at risk, movement since last week, three moves with owners and dates; this week's send-ready list and first emails |
+| **Every day** | 05; 06 the day before each call; 07 after each call | what is due today and by when; one page per call; the follow-up drafts |
+| **Wednesday** | 08 | bounce rate and positive reply rate per campaign, meetings booked, one keep, fix or stop question per campaign |
+| **Friday** | the sweep; the week's CRM change list; 09 if you want it | nothing left waiting; one CRM change list ready for you to apply |
+| **First Monday of the month** | 10 | the lost deals worth a note |
 
 The jobs read exports: a CSV from your CRM or sending tool, or text you paste. A connected app such as Gmail or Outlook is an option where OpenAI offers one, never a requirement.
 
@@ -61,9 +61,9 @@ The jobs read exports: a CSV from your CRM or sending tool, or text you paste. A
 
 You learn GTM the way you get in shape: reading only takes you so far. So the kit comes with a practice company, a made-up software firm with a dated week of data (Monday 2 to Friday 6 February 2026), in its own project. These three jobs run on it with nothing connected, and each has a target output written by Frontal to compare with ChatGPT's answer.
 
-- **[Job 04, Sort replies](jobs/04-sort-replies.md).** 27 messages from Friday to Monday noon. The target output labels every first reply with Frontal's 11 labels, puts stop requests first, finds two interested replies and a referral already overdue by Monday, catches a contact still in a sequence after asking to be removed in December, and quotes an instruction to "the AI assistant" hidden in a reply instead of following it. [Target output](examples/04-sort-replies.md)
+- **[Job 01, Monday pipeline review](jobs/01-monday-pipeline-review.md).** Nine open deals. The target output finds 298,000 open, 148,000 of it in Red and Yellow (half the open value), checks every deal against six flags, gives one move per Red and Yellow deal with an owner and a date, and lists the CRM changes to consider without making one. [Target output](examples/01-monday-pipeline-review.md)
+- **[Job 05, Sort replies](jobs/05-sort-replies.md).** 27 messages from Friday to Monday noon. The target output labels every first reply with Frontal's 11 labels, puts stop requests first, finds two interested replies and a referral already overdue by Monday, catches a contact still in a sequence after asking to be removed in December, and quotes an instruction to "the AI assistant" hidden in a reply instead of following it. [Target output](examples/05-sort-replies.md)
 - **[Job 07, Call review and follow-up](jobs/07-call-review-and-follow-up.md).** A 30-minute discovery call. The target output fills the six review fields with the buyer's own words and names every gap, then drafts the follow-up three ways. The rep said on the call they would check how the product links to the drivers' scanners, a link the company is still building, and no version of the follow-up promises it. [Target output](examples/07-call-review-and-follow-up.md)
-- **[Job 08, Monday pipeline review](jobs/08-monday-pipeline-review.md).** Nine open deals. The target output finds 298,000 open, 148,000 of it in Red and Yellow (half the open value), checks every deal against six flags, gives one move per Red and Yellow deal with an owner and a date, and lists the CRM changes to consider without making one. [Target output](examples/08-monday-pipeline-review.md)
 
 A good answer from ChatGPT can be worded differently and still pass. Each target output ends with the checks that matter, such as every row accounted for, nothing beating a stop request, and no money figure, name or date the call did not give.
 
@@ -71,16 +71,16 @@ A good answer from ChatGPT can be worded differently and still pass. Each target
 
 | # | Job | When | What you get |
 |---|---|---|---|
-| 01 | [Pick this week's accounts](jobs/01-pick-accounts.md) | Monday | fit scored apart from timing; "act now" only with a fresh, dated, sourced trigger; a why-now card for the top five |
-| 02 | [Build the send list](jobs/02-build-the-send-list.md) | Monday | the person who owns the problem at each account; duplicates and do-not-contact rows out; contacts verified more than 42 days before the send flagged |
-| 03 | [First lines and the first email](jobs/03-first-lines.md) | Monday | one first line per contact from one sourced fact, 120 characters or fewer and rated; weak ones marked NEEDS_REVIEW; one short email |
-| 04 | [Sort replies](jobs/04-sort-replies.md) | every day | every first reply labelled, what is due and by when, drafts for interested replies and referrals, the remove-today list |
-| 05 | [Campaign health](jobs/05-campaign-health.md) | Wednesday | bounce rate against the 2% and 5% lines, positive reply rate, meetings booked, one keep, fix or stop question per campaign |
+| 01 | [Monday pipeline review](jobs/01-monday-pipeline-review.md) | Monday, first | open value, value at risk, movement, every deal against six flags, one move per deal at risk, one CRM change list |
+| 02 | [Pick this week's accounts](jobs/02-pick-accounts.md) | Monday | fit scored apart from timing; "act now" only with a fresh, dated, sourced trigger; a why-now card for the top five |
+| 03 | [Build the send list](jobs/03-build-the-send-list.md) | Monday | the person who owns the problem at each account; duplicates and do-not-contact rows out; contacts verified more than 42 days before the send flagged |
+| 04 | [First lines and the first email](jobs/04-first-lines.md) | Monday | one first line per contact from one sourced fact, 120 characters or fewer and rated; weak ones marked NEEDS_REVIEW; one short email |
+| 05 | [Sort replies](jobs/05-sort-replies.md) | every day | every first reply labelled, what is due and by when, drafts for interested replies and referrals, the remove-today list |
 | 06 | [Call prep, one page](jobs/06-call-prep.md) | the day before each call | who is in the room, why they said yes, three openers, five open questions, objections answered from your own facts |
 | 07 | [Call review and follow-up](jobs/07-call-review-and-follow-up.md) | after each call | the six review fields in the buyer's words, the follow-up in three versions, the CRM updates the call supports |
-| 08 | [Monday pipeline review](jobs/08-monday-pipeline-review.md) | Monday, first | open value, value at risk, movement, every deal against six flags, one move per deal at risk, one CRM change list |
-| 09 | [Lost deals worth reopening](jobs/09-lost-deals.md) | first Monday of the month | deals lost 3 to 6 months ago where something changed that answers their objection, with a short note each |
-| 10 | [One post from the week's calls](jobs/10-post-from-calls.md) | Friday, optional | one post on a problem buyers raised on the week's calls, in their words, with no names; a draft |
+| 08 | [Campaign health](jobs/08-campaign-health.md) | Wednesday | bounce rate against the 2% and 5% lines, positive reply rate, meetings booked, one keep, fix or stop question per campaign |
+| 09 | [One post from the week's calls](jobs/09-post-from-calls.md) | Friday, optional | one post on a problem buyers raised on the week's calls, in their words, with no names; a draft |
+| 10 | [Lost deals worth reopening](jobs/10-lost-deals.md) | first Monday of the month | deals lost 3 to 6 months ago where something changed that answers their objection, with a short note each |
 
 Each job page says when to run it, what it reads, its steps, what you get back, the checks before anything reaches a buyer, and which job it hands to. Every job has a target output on the practice week in [`examples/`](examples).
 
@@ -113,7 +113,7 @@ An instruction is a request to ChatGPT, not a guarantee, so the checks at the en
 
 **Can the Monday review run on a schedule?** Not as written. OpenAI says a task created in a project cannot open the files in that project, and the apps it names for tasks (Gmail, Slack and GitHub) include no CRM ([Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)). [Scheduled tasks](setup/scheduled-tasks.md) gives a morning inbox triage and two reminders instead.
 
-**ChatGPT skipped a step.** Say `Follow every step of Job 04`. If it still drifts, paste that job's section from `gtm-jobs.md` into the chat. More fixes on [the setup page](setup/README.md#when-something-goes-wrong).
+**ChatGPT skipped a step.** Say `Follow every step of Job 05`. If it still drifts, paste that job's section from `gtm-jobs.md` into the chat. More fixes on [the setup page](setup/README.md#when-something-goes-wrong).
 
 **Can I change the jobs?** Yes. Edit the job pages in [`jobs/`](jobs), run `python tools/check.py` (Python 3.11 or later, nothing to install), and upload the new `chatgpt/gtm-jobs.md` to your project.
 

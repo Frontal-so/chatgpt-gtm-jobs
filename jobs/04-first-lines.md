@@ -1,12 +1,12 @@
-# Job 03: First lines and the first email
+# Job 04: First lines and the first email
 
 ## When to run it
 
-Monday, after Job 02, for the send-ready list. Again for any contact who comes back verified.
+Monday, after Job 03, for the send-ready list. Again for any contact who comes back verified.
 
 ## What it reads
 
-- Job 02's send-ready list and Job 01's why-now cards.
+- Job 03's send-ready list and Job 02's why-now cards.
 - The profile: what we sell (heading 1), their words (6), facts copy may use (8), the voice (11).
 - At most one web page for a contact whose card is thin, with its link kept.
 
@@ -39,14 +39,14 @@ Monday, after Job 02, for the send-ready list. Again for any contact who comes b
 ## Hands to
 
 - **The reader's sending tool:** the lines and the email, sent by the reader.
-- **04:** the replies they bring.
+- **05:** the replies they bring.
 
 ## Try it on the practice company
 
-Practice day: Monday 2 February 2026, after Jobs 01 and 02 (in a new chat it runs them first). In the GTM Practice project, say `Job 03 on the practice company`.
+Practice day: Monday 2 February 2026, after Jobs 02 and 03 (in a new chat it runs them first). In the GTM Practice project, say `Job 04 on the practice company`.
 
 Sections: Profile; Accounts; Events; Contacts; Do not contact
 
 ## What a good answer looks like
 
-Four lines for the send-ready contacts, each on its dated trigger, under 120 characters with its link; F010's line rated lower because its page gives no date; L010-1's line written and held until the contact is re-verified; one email built on facts F1 and F3 that offers a short outline in place of a meeting, with the offer bracketed for the reader to confirm. [The illustrative target output](../examples/03-first-lines.md).
+Four lines for the send-ready contacts, each on its dated trigger, under 120 characters with its link; F010's line rated lower because its page gives no date; L010-1's line written and held until the contact is re-verified; one email built on facts F1 and F3 that offers a short outline in place of a meeting, with the offer bracketed for the reader to confirm. [The illustrative target output](../examples/04-first-lines.md).

@@ -1,4 +1,4 @@
-# Job 10: One post from the week's calls
+# Job 09: One post from the week's calls
 
 ## When to run it
 
@@ -49,10 +49,10 @@ Friday, after the sweep, if the reader wants a post. Optional: the week works wi
 
 ## Try it on the practice company
 
-Practice day: Friday 6 February 2026, on the week's calls. In the GTM Practice project, say `Job 10 on the practice company`.
+Practice day: Friday 6 February 2026, on the week's calls. In the GTM Practice project, say `Job 09 on the practice company`.
 
 Sections: Profile; Call: Practice Account L044, 3 February; Call: Practice Account W031, 4 February; Call: Practice Account W027, 4 February; Call: Practice Account F017, 5 February
 
 ## What a good answer looks like
 
-Eight problems from the four calls. Two are heard on three calls each: the day's plan not holding, and more work meaning another planner. The post takes the planner one, because heading 8 holds a result on planning time (F4). It quotes no full sentence, names no one, carries no figure from the calls and leaves the scanner link out (heading 9: not for copy). Three questions go back to the profile: a payback figure, a wholesale result, and what planners and drivers say once they use it. [The illustrative target output](../examples/10-post-from-calls.md).
+Eight problems from the four calls. Two are heard on three calls each: the day's plan not holding, and more work meaning another planner. The post takes the planner one, because heading 8 holds a result on planning time (F4). It quotes no full sentence, names no one, carries no figure from the calls and leaves the scanner link out (heading 9: not for copy). Three questions go back to the profile: a payback figure, a wholesale result, and what planners and drivers say once they use it. [The illustrative target output](../examples/09-post-from-calls.md).

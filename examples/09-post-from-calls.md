@@ -1,10 +1,10 @@
-# Job 10 on the practice company: one post from the week's calls
+# Job 09 on the practice company: one post from the week's calls
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 10, Friday 6 February 2026, on the week's four calls: Practice Account L044 (3 February), W031 and W027 (4 February), F017 (5 February). Only the buyers' lines are mined, never the reps'.
+**Practice:** Job 09, Friday 6 February 2026, on the week's four calls: Practice Account L044 (3 February), W031 and W027 (4 February), F017 (5 February). Only the buyers' lines are mined, never the reps'.
 
 ## 1. What the calls said
 

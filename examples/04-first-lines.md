@@ -1,10 +1,10 @@
-# Job 03 on the practice company: first lines and the first email
+# Job 04 on the practice company: first lines and the first email
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 03, Monday 2 February 2026, for Job 02's four send-ready contacts, plus L010-1 held until re-verified. Planned send: Wednesday 4 February. None of them is on the do-not-contact list.
+**Practice:** Job 04, Monday 2 February 2026, for Job 03's four send-ready contacts, plus L010-1 held until re-verified. Planned send: Wednesday 4 February. None of them is on the do-not-contact list.
 
 ## 1. First lines
 
@@ -55,4 +55,4 @@ Facts used: F1 and F3, both "may go outside: yes". No price (F6 is "no"); no cus
 - F010's line is rated lower, or flagged, because its date is unknown; no date was invented for it.
 - The email states nothing beyond F1 and F3, and no price; any offer it makes is bracketed for you to confirm.
 - The subject is 5 words or fewer, lower case; no banned word ("seamless", "leverage", "circle back", "just checking in", "game-changer").
-- Nobody outside Job 02's send-ready list gets a send-ready line.
+- Nobody outside Job 03's send-ready list gets a send-ready line.

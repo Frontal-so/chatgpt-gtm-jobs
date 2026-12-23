@@ -1,10 +1,10 @@
-# Job 01 on the practice company: pick this week's accounts
+# Job 02 on the practice company: pick this week's accounts
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 01 on the 28 accounts in the practice file, Monday 2 February 2026. Events from the Events section (in real use, a web search). Scoring and windows from the profile, headings 4 and 5.
+**Practice:** Job 02 on the 28 accounts in the practice file, Monday 2 February 2026. Events from the Events section (in real use, a web search). Scoring and windows from the profile, headings 4 and 5.
 
 ## 1. Act now
 
@@ -43,7 +43,7 @@ Scores: L061 size 25, industry 15, sites 30 (12 sites), revenue 20, ownership 10
 
 **Practice Account F012** (field services, 320 people, 6 sites, Ireland, private; 90, A)
 - **Why now:** three open roles for service planners and dispatchers, 26 January, fresh to 25 February ([source](https://practice-account-f012.example/news/2026-01-27-hiring)).
-- **Owns it:** Head of Service. (Job 02 checks the contacts against the do-not-contact list.)
+- **Owns it:** Head of Service. (Job 03 checks the contacts against the do-not-contact list.)
 - **Theory:** hiring planners and dispatchers together suggests jobs are growing faster than they can be planned.
 - **Angle:** "Engineers arrive without the part or the job history." Proof: F3, set-up in two weeks for up to ten sites.
 - **First call:** What is driving the three hires? How are jobs planned across the six sites today? What would the new planners spend their first month on?
@@ -94,9 +94,9 @@ Scores: L061 size 25, industry 15, sites 30 (12 sites), revenue 20, ownership 10
 
 ## Before you use this
 
-- F010's hub has no date on its page: check it before the card goes into Job 03.
+- F010's hub has no date on its page: check it before the card goes into Job 04.
 - W040's row says 6 sites and its news says a seventh: the score does not change (6 to 9 sites score 20).
-- Nobody has been looked up or written to yet: Job 02 builds the list.
+- Nobody has been looked up or written to yet: Job 03 builds the list.
 
 ---
 
@@ -106,4 +106,4 @@ Scores: L061 size 25, industry 15, sites 30 (12 sites), revenue 20, ownership 10
 - L061 acts on its planner roles, not its stale new-leader event.
 - F005, L003 and W033 keep warm, each with the reason; F014's unknown sites scored 4, not 0.
 - Every trigger has a date, an age and a link; F010's age is marked as counted from the found date.
-- No contact names or emails appear: that is Job 02.
+- No contact names or emails appear: that is Job 03.

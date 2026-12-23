@@ -19,7 +19,7 @@ On the web, open **Scheduled** in the sidebar and select **New task**. Enter the
 
 Needs the Gmail app connected (**Settings > Plugins**). While you try it, set the app's permission to "Always ask" or "Allow read-only tools" (see [Safety](safety.md)).
 
-This is not Job 04. It has no label history, no do-not-contact list and no profile, so it only finds candidates; the sort stays Job 04 in your GTM project. On Free the task runs in a window, not at a set time, so do not count on it to catch an interested reply the same morning.
+This is not Job 05. It has no label history, no do-not-contact list and no profile, so it only finds candidates; the sort stays Job 05 in your GTM project. On Free the task runs in a window, not at a set time, so do not count on it to catch an interested reply the same morning.
 
 > Each morning, read the emails that reached my Gmail inbox since this task last ran. Look only at replies to emails I sent first. Return two short lists and nothing else.
 >
@@ -40,5 +40,5 @@ The two reminders run no job. The jobs run in your GTM project, on your exports.
 
 ## Not offered as tasks, and why
 
-- **The Monday pipeline review:** a task cannot read your project files and OpenAI names no CRM for tasks, so the review stays Job 08 in the project.
+- **The Monday pipeline review:** a task cannot read your project files and OpenAI names no CRM for tasks, so the review stays Job 01 in the project.
 - **Call prep:** it needs your profile and the call's context, which a task cannot open. It stays Job 06, the day before the call.

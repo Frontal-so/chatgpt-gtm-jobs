@@ -1,8 +1,8 @@
-# Job 09: Lost deals worth reopening
+# Job 10: Lost deals worth reopening
 
 ## When to run it
 
-The first Monday of each month, after Job 08.
+The first Monday of each month, after Job 01.
 
 ## What it reads
 
@@ -39,14 +39,14 @@ The first Monday of each month, after Job 08.
 ## Hands to
 
 - **The reader's inbox:** the drafts, sent by the reader.
-- **08:** any deal that reopens.
+- **01:** any deal that reopens.
 
 ## Try it on the practice company
 
-Practice day: Monday 2 February 2026, the first Monday of February. In the GTM Practice project, say `Job 09 on the practice company`. In practice the changes come from the Changes section, not a web search.
+Practice day: Monday 2 February 2026, the first Monday of February. In the GTM Practice project, say `Job 10 on the practice company`. In practice the changes come from the Changes section, not a web search.
 
 Sections: Profile; Deals; Changes; Do not contact
 
 ## What a good answer looks like
 
-The window is deals lost from 3 August to 2 November 2025. L033 (lost 21 August: "Our planners did not want to change how they work.") gets a short note led by its new Head of Operations of 20 January. F022 is in the window but nothing changed, so nothing is drafted. W012 is too old by five days; L048's objection, the scanner link, is still not live, and it is too recent anyway. [The illustrative target output](../examples/09-lost-deals.md).
+The window is deals lost from 3 August to 2 November 2025. L033 (lost 21 August: "Our planners did not want to change how they work.") gets a short note led by its new Head of Operations of 20 January. F022 is in the window but nothing changed, so nothing is drafted. W012 is too old by five days; L048's objection, the scanner link, is still not live, and it is too recent anyway. [The illustrative target output](../examples/10-lost-deals.md).

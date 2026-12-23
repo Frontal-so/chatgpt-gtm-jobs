@@ -1,16 +1,16 @@
-# Job 02 on the practice company: build the send list
+# Job 03 on the practice company: build the send list
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 02, Monday 2 February 2026, for Job 01's five act-now accounts (L061, W040, F010, F012, L010). Planned send: Wednesday 4 February. A row verified before 24 December 2025, or with no date, is stale at the send. Contact history: the replies and the labels already given, both as of 2 February.
+**Practice:** Job 03, Monday 2 February 2026, for Job 02's five act-now accounts (L061, W040, F010, F012, L010). Planned send: Wednesday 4 February. A row verified before 24 December 2025, or with no date, is stale at the send. Contact history: the replies and the labels already given, both as of 2 February.
 
 ## 1. Send-ready: the first email, one per account
 
 | Account | Contact | Title | Email | Verified | Days at send | Why this person |
 |---|---|---|---|---|---|---|
-| L061 | Contact L061-1 | Head of Transport | contact.l061-1@practice-account-l061.example | 22 Jan 2026 | 13 | owns the planner roles in Job 01's card |
+| L061 | Contact L061-1 | Head of Transport | contact.l061-1@practice-account-l061.example | 22 Jan 2026 | 13 | owns the planner roles in Job 02's card |
 | W040 | Contact W040-1 | Head of Transport | contact.w040-1@practice-account-w040.example | 21 Jan 2026 | 14 | owns the new depot's routes |
 | F010 | Contact F010-1 | Head of Service | contact.f010-1@practice-account-f010.example | 23 Jan 2026 | 12 | owns the new service hub |
 | F012 | Contact F012-1 | Operations Manager | contact.f012-1@practice-account-f012.example | 27 Jan 2026 | 8 | the Head of Service asked not to be contacted; Operations Manager is the next champion title |
@@ -53,8 +53,8 @@ No possible duplicates (a match on name and title only) were found. Nobody is ou
 
 ## 6. Not this week
 
-- Contact F005-1 (Practice Account F005: keep warm in Job 01).
-- Contact W047-1 (Practice Account W047: out in Job 01, layoff hold to 8 April).
+- Contact F005-1 (Practice Account F005: keep warm in Job 02).
+- Contact W047-1 (Practice Account W047: out in Job 02, layoff hold to 8 April).
 
 ## 7. The count
 

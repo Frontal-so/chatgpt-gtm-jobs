@@ -10,16 +10,16 @@
 
 | Job | Practice day and settings |
 |---|---|
-| 01 | Monday 2 February 2026. In practice the events come from the Events section, not a web search. |
-| 02 | Monday 2 February 2026; planned send Wednesday 4 February. It uses Job 01's act-now accounts; if Job 01 has not run in this chat, it runs Job 01 first. |
-| 03 | Monday 2 February 2026, after Jobs 01 and 02 (in a new chat it runs them first). |
-| 04 | Monday 2 February 2026 at 12:00. The replies export holds every message from Friday 30 January 00:00 to Monday noon. |
-| 05 | Wednesday 4 February 2026. The window is 28 January to 3 February, against 21 to 27 January. |
+| 01 | Monday 2 February 2026. No Job 07 updates yet: the week's first call is on Tuesday. |
+| 02 | Monday 2 February 2026. In practice the events come from the Events section, not a web search. |
+| 03 | Monday 2 February 2026; planned send Wednesday 4 February. It uses Job 02's act-now accounts; if Job 02 has not run in this chat, it runs Job 02 first. |
+| 04 | Monday 2 February 2026, after Jobs 02 and 03 (in a new chat it runs them first). |
+| 05 | Monday 2 February 2026 at 12:00. The replies export holds every message from Friday 30 January 00:00 to Monday noon. |
 | 06 | Monday 2 February 2026, preparing the discovery call with Practice Account L044 on Tuesday 3 February at 14:00. In practice the snapshot reads the Accounts and Events sections, not the web. |
 | 07 | Tuesday 3 February 2026, after the 14:00 discovery call with Practice Account L044. |
-| 08 | Monday 2 February 2026. No Job 07 updates yet: the week's first call is on Tuesday. |
-| 09 | Monday 2 February 2026, the first Monday of February. In practice the changes come from the Changes section, not a web search. |
-| 10 | Friday 6 February 2026, on the week's calls. |
+| 08 | Wednesday 4 February 2026. The window is 28 January to 3 February, against 21 to 27 January. |
+| 09 | Friday 6 February 2026, on the week's calls. |
+| 10 | Monday 2 February 2026, the first Monday of February. In practice the changes come from the Changes section, not a web search. |
 
 ## Profile (known as of Monday 2 February 2026)
 

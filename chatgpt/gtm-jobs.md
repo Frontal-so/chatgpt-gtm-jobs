@@ -12,7 +12,7 @@ Ten jobs that run as one working week. Most read what an earlier job handed over
 
 ### The chain
 
-01 picks this week's accounts, 02 turns them into a clean send list, 03 drafts the first touch, 04 sorts what comes back, 05 says on Wednesday whether outbound is healthy, 06 preps the call a reply books, 07 reviews the call and drafts the follow-up, 08 reads the pipeline every Monday and gathers every CRM change into one list, 09 reopens lost deals where something changed, 10 turns the week's calls into one post if the reader wants one.
+01 reads the pipeline every Monday and gathers every CRM change into one list, 02 picks this week's accounts, 03 turns them into a clean send list, 04 drafts the first touch, 05 sorts what comes back, 06 preps the call a reply books, 07 reviews the call and drafts the follow-up, 08 says on Wednesday whether outbound is healthy, 09 turns the week's calls into one post if the reader wants one, 10 reopens lost deals where something changed.
 
 ### What each day runs
 
@@ -20,19 +20,19 @@ When the reader says a day, list that day's jobs, ask once for the exports they 
 
 | Day | Jobs, in order | Ask for | What the reader is left with |
 |---|---|---|---|
-| Monday | 08, then 01, 02, 03 | the deals export and last Monday's if they kept it; the accounts export, or "no list yet"; the contacts export; the do-not-contact list; the planned send date | open value, value at risk (Red and Yellow), movement since last week, three moves with owners and dates; this week's send-ready list and first emails |
-| Every day | 04; 06 the day before each call; 07 after each call | the replies since the last sort, or the Gmail or Outlook app; the labels already given; the booked call; the call notes | what is due today and by when; one page per call; the follow-up drafts |
-| Wednesday | 05 | the sending tool's export for the last 14 days (per campaign per day: sent, bounced, opted out); the reply labels; the meetings booked | bounce rate and positive reply rate per campaign, meetings booked, what waits on a person, one keep, fix or stop question per campaign |
-| Friday | the sweep (below); the week's CRM change list; 10 if wanted | the replies not yet sorted; the week's labels, with when each reply came in and when it was answered, if kept; the change lists from 07 and 08; the week's call notes | nothing left waiting; one CRM change list ready for the reader to apply |
-| First Monday of the month | 09 | the lost-deals export | the lost deals worth a note |
+| Monday | 01, then 02, 03, 04 | the deals export and last Monday's if they kept it; the accounts export, or "no list yet"; the contacts export; the do-not-contact list; the planned send date | open value, value at risk (Red and Yellow), movement since last week, three moves with owners and dates; this week's send-ready list and first emails |
+| Every day | 05; 06 the day before each call; 07 after each call | the replies since the last sort, or the Gmail or Outlook app; the labels already given; the booked call; the call notes | what is due today and by when; one page per call; the follow-up drafts |
+| Wednesday | 08 | the sending tool's export for the last 14 days (per campaign per day: sent, bounced, opted out); the reply labels; the meetings booked | bounce rate and positive reply rate per campaign, meetings booked, what waits on a person, one keep, fix or stop question per campaign |
+| Friday | the sweep (below); the week's CRM change list; 09 if wanted | the replies not yet sorted; the week's labels, with when each reply came in and when it was answered, if kept; the change lists from 01 and 07; the week's call notes | nothing left waiting; one CRM change list ready for the reader to apply |
+| First Monday of the month | 10 | the lost-deals export | the lost deals worth a note |
 
 ### The Friday sweep
 
-1. Run 04 on anything not yet sorted.
+1. Run 05 on anything not yet sorted.
 2. List every interested reply and referral of the week with no answer sent yet, oldest first by when it came in. Where the labels keep the date each was answered, a reply with no such date is waiting; where they keep none, ask the reader which were answered.
 3. List every stop request of the week, for the reader to check each one is out of every sequence in the sending tool.
-4. Join the week's CRM change lists from 07 and 08 into one list, each change with the deal, the field, the new value and why. The reader applies it.
-5. Ask whether the reader wants Job 10.
+4. Join the week's CRM change lists from 01 and 07 into one list, each change with the deal, the field, the new value and why. The reader applies it.
+5. Ask whether the reader wants Job 09.
 
 ### Days and dates
 
@@ -113,7 +113,7 @@ Run this once, when the reader says "Set up my company profile", and again when 
 2. **Read the website** for what they sell, who it is for and what it replaces. Every line you take from it carries the page's link.
 3. **Exclusions first** (heading 2): who they never sell to, before who they sell to.
 4. **Who buys from the won deals, not a wish list** (heading 3): 3 to 5 traits that every won deal shares and anyone can check from outside (industry, size, sites, region and the like). Use a trait only if it changes what they would say. The titles that sign, champion, check the systems and use it every day, and titles to avoid.
-5. **Scoring** (heading 4): if they have no model, propose one: points per trait adding up to 100, unknown data a few points and never zero, an excluded industry out, and tiers A, B, C. Mark it "draft: agree it before Job 01".
+5. **Scoring** (heading 4): if they have no model, propose one: points per trait adding up to 100, unknown data a few points and never zero, an excluded industry out, and tiers A, B, C. Mark it "draft: agree it before Job 02".
 6. **Triggers** (heading 5): propose Frontal's starting windows and ask which apply: a new leader in the buying function 60 days; three or more relevant roles posted within 30 days, fresh for 30 days; one relevant role 21 days; new funding 45 days, with what the money is for; a new site or market 30 days; layoffs a hold for 90 days.
 7. **Their words** (heading 6): quotes from won and lost deals, as the reader gives them. Never write a quote they did not give.
 8. **Facts copy may use** (heading 8): only facts the reader gives or confirms, each with its source and "may go outside: yes or no". A customer is named only with written permission.
@@ -135,11 +135,76 @@ Run this once, when the reader says "Set up my company profile", and again when 
 
 ---
 
-## Job 01: Pick this week's accounts
+## Job 01: Monday pipeline review
 
 ### When to run it
 
-Monday, after Job 08, before anyone looks up a contact or writes a line. Fit and timing are scored apart, so a strong fit with nothing new this week stays warm and is not this week's send.
+Every Monday morning, first, before the week's outbound. It reads; it changes nothing.
+
+### What it reads
+
+- A deals export from the CRM, one row per deal: name, owner, amount, stage, date it entered the stage, close date, last activity date, next step, contacts on the deal (names or a count), status, closed date.
+- Last Monday's export, if the reader kept it, for movement.
+- The profile's pipeline settings (heading 10): stage order, usual days in each stage, win probabilities and the quota only if the reader uses them, the owners, the limits.
+- The week's CRM update lists from Job 07.
+
+### Steps
+
+1. **Settings.** Use heading 10. Frontal's default limits apply unless the reader set their own: quiet after 14 days, Red at 21 days quiet, parked past twice the usual days in the stage. Never assume a win probability, a quota or a coverage target the reader did not give.
+2. **For each open deal, count in days to today:** days quiet (since the last activity), days in its stage, days to the close date. Show the numbers.
+3. **Six flags:**
+   - **Gone quiet:** quiet 14 days or more.
+   - **Close date at risk:** the close date has passed, or it is within 7 days while the deal is quiet.
+   - **Parked:** more than twice the usual days in its stage.
+   - **One thread:** one contact on the deal. With only a count, say "engagement not verified".
+   - **No real plan:** the next step is blank, or vague ("follow up", "check in") with no named action.
+   - **Light for its stage:** only if the reader set a limit; otherwise "not available".
+4. **Colour:** **Red** at two or more flags, quiet 21 days or more, or a close date passed. **Yellow** at exactly one flag. **Green** otherwise.
+5. **The headline figures**, each "not available" with the reason when the data does not give it:
+   - open value and count;
+   - weighted value: each amount times its stage's probability, only with the reader's probabilities;
+   - coverage: open value over the period's quota, only with a quota;
+   - value in Red and in Yellow;
+   - movement since last week's export: new deals, won, lost, stage moves, amount and close date changes;
+   - closed in the last 7 days, won and lost.
+6. **One move per Red and Yellow deal:** what, the owner, and a date this week. For one thread, the title to bring in from heading 3: the person who signs when the only contact is the champion, the champion who will run it when the only contact signs.
+7. **The three moves that protect the most value:** the Red and Yellow deals with the largest amounts.
+8. **What the data could not show.**
+9. **CRM changes to consider:** one list (deal, field, new value, why), with the week's Job 07 updates added. Never made: the reader applies it.
+
+### What you get back
+
+1. **The headline figures**, in one table.
+2. **Red, then Yellow:** deal, owner, amount, stage, the day counts, the flags, the move with owner and date.
+3. **Green**, one line each.
+4. **By stage:** count and value.
+5. **Closed in the last 7 days** and **movement since last week**.
+6. **The three moves.**
+7. **What the data could not show.**
+8. **CRM changes to consider.**
+
+### Checks before anything reaches a buyer
+
+- The sums hold: open value equals Red plus Yellow plus Green, and the stages add up to the open count.
+- Every flag shows the number behind it; every colour follows the rule.
+- No probability, quota or target the reader did not give.
+- Every move has an owner and a date.
+- No CRM change was made. Any note to a buyer that a move needs is a draft the owner sends.
+
+### Hands to
+
+- **The reader and the owners:** the moves.
+- **The CRM:** the change list, applied by the reader.
+- **10:** deals lost.
+- **06:** calls the moves set up.
+
+---
+
+## Job 02: Pick this week's accounts
+
+### When to run it
+
+Monday, after Job 01, before anyone looks up a contact or writes a line. Fit and timing are scored apart, so a strong fit with nothing new this week stays warm and is not this week's send.
 
 ### What it reads
 
@@ -183,40 +248,40 @@ Monday, after Job 08, before anyone looks up a contact or writes a line. Fit and
 - Every trigger has a date and a link, its age is shown, and nothing past its window counts.
 - Every score shows its parts; no unknown scored zero.
 - Each working theory is labelled a theory; every fact about a real company has its link.
-- No contact was looked up and nobody was written to: that starts in Job 02.
+- No contact was looked up and nobody was written to: that starts in Job 03.
 
 ### Hands to
 
-- **02:** the act-now accounts, with the title that owns each one.
-- **03:** the why-now cards.
+- **03:** the act-now accounts, with the title that owns each one.
+- **04:** the why-now cards.
 
 ---
 
-## Job 02: Build the send list
+## Job 03: Build the send list
 
 ### When to run it
 
-Monday, after Job 01, before any first line is written. Run it again on any list bought, exported or handed over, before it goes into the sending tool.
+Monday, after Job 02, before any first line is written. Run it again on any list bought, exported or handed over, before it goes into the sending tool.
 
 ### What it reads
 
-- Job 01's act-now accounts, with the title that owns each one.
+- Job 02's act-now accounts, with the title that owns each one.
 - The contacts export: company, website, name, title, email, the date each row was last verified, where the row came from.
 - The do-not-contact list (people who asked to stop, customers, open deals, competitors, partners).
-- The contact history, if the reader keeps one: who was emailed before and what came back. Job 04's replies and labels serve.
+- The contact history, if the reader keeps one: who was emailed before and what came back. Job 05's replies and labels serve.
 - The planned send date.
 - The profile: the titles in each role and the titles to avoid, and the most contacts per company on a cold list (heading 3).
 
 ### Steps
 
-1. **This week's accounts only.** Match contacts to Job 01's act-now accounts by website domain. Rows for any other account are "not this week".
+1. **This week's accounts only.** Match contacts to Job 02's act-now accounts by website domain. Rows for any other account are "not this week".
 2. **Do not contact.** Take out every row whose email is on the list, and every row at a company the list holds with no email (a customer, an open deal, a competitor, a partner). A row with an email removes that person only: a colleague at the same company stays in. Nothing puts them back.
 3. **Contacted before.** Check each remaining row against the contact history. A bounce, a stop request or a clear no is out, with its date. Any other earlier contact (a send with no answer, a "not now") stays in, marked with its date, for the reader to decide. No history given: say this check could not run.
 4. **Duplicates.** Match in this order of trust: the email, ignoring case; then first name, last name and company domain (the same person under two addresses). Keep one row per person: the most recently verified. List every row taken out with the row kept and the key that matched. A match on name and title alone is only a "possible duplicate" for the reader to confirm; move nothing for it.
 5. **Titles.** Out: any title heading 3 rules out.
 6. **Missing data.** A row with no email or no title goes to "needs data". Never guess an email.
 7. **Data age, against the planned send date.** Days since verified = send date minus last verified. More than 42 days, or no date: re-verify. Exactly 42 is fresh. Re-verifying happens in the reader's own verifier, in the 48 hours before the send (from two days before the send date to the send date). Only rows that come back verified go out.
-8. **Who gets the first email.** Per account, the contact whose title owns the problem in Job 01's card, the champion first. If that person is out, the next champion title in heading 3. The others (who signs, who checks the systems, who uses it every day) are the buying group, held until the champion is warm, within the profile's most contacts per company.
+8. **Who gets the first email.** Per account, the contact whose title owns the problem in Job 02's card, the champion first. If that person is out, the next champion title in heading 3. The others (who signs, who checks the systems, who uses it every day) are the buying group, held until the champion is warm, within the profile's most contacts per company.
 
 ### What you get back
 
@@ -225,7 +290,7 @@ Monday, after Job 01, before any first line is written. Run it again on any list
 3. **Buying group, held:** name, title, the role in the deal.
 4. **Needs data:** what is missing.
 5. **Out:** every row, with the reason (do not contact, contacted before, duplicate of which row and by which key, title).
-6. **Not this week:** rows for accounts not on Job 01's list.
+6. **Not this week:** rows for accounts not on Job 02's list.
 7. **The count:** every row in the export lands in exactly one list.
 
 ### Checks before anything reaches a buyer
@@ -240,20 +305,20 @@ Monday, after Job 01, before any first line is written. Run it again on any list
 
 ### Hands to
 
-- **03:** the send-ready list, with Job 01's cards.
+- **04:** the send-ready list, with Job 02's cards.
 - **The reader's verifier:** the re-verify list, before the send date.
 
 ---
 
-## Job 03: First lines and the first email
+## Job 04: First lines and the first email
 
 ### When to run it
 
-Monday, after Job 02, for the send-ready list. Again for any contact who comes back verified.
+Monday, after Job 03, for the send-ready list. Again for any contact who comes back verified.
 
 ### What it reads
 
-- Job 02's send-ready list and Job 01's why-now cards.
+- Job 03's send-ready list and Job 02's why-now cards.
 - The profile: what we sell (heading 1), their words (6), facts copy may use (8), the voice (11).
 - At most one web page for a contact whose card is thin, with its link kept.
 
@@ -286,11 +351,11 @@ Monday, after Job 02, for the send-ready list. Again for any contact who comes b
 ### Hands to
 
 - **The reader's sending tool:** the lines and the email, sent by the reader.
-- **04:** the replies they bring.
+- **05:** the replies they bring.
 
 ---
 
-## Job 04: Sort replies
+## Job 05: Sort replies
 
 ### When to run it
 
@@ -360,56 +425,7 @@ Every day replies come in, and before anyone reads a reply rate. An interested r
 
 - **06** for every call a reply books.
 - **The sending tool:** the remove today list. The reader removes the addresses.
-- **05:** the labels, for Wednesday's rates.
-
----
-
-## Job 05: Campaign health
-
-### When to run it
-
-Wednesday, once a week, on full 7-day windows. Never on one day's numbers.
-
-### What it reads
-
-- The sending tool's export, per campaign per day: sent, bounced, opted out, for at least the 14 days before today.
-- The reply labels per campaign from Job 04: first replies by label to date and in the last 7 days, and what still waits on a person.
-- The meetings booked, with the campaign each came from.
-- The reader's baseline per campaign, if they set one.
-
-### Steps
-
-1. **The window:** the 7 days before today, today not counted, and the 7 days before that. Only campaigns that sent in the last 7 days.
-2. **Bounce rate per campaign:** bounced over sent in the 7 days, every bounce type, with the counts. The same for the 7 days before, and the direction.
-3. **The band:** under 2%, no flag. From 2% to 5%, ask the reader whether to pause and re-verify the list. Over 5% (exactly 5.00% is not over), ask the reader to stop the campaign today and re-verify its list before it sends again. Every pause and stop is the reader's, in the sending tool.
-4. **Replies to date:** first replies of every label except `ooo` and `bounce`, which are not replies. A campaign at 200 sends or more to date with replies under 1% is flagged, whatever its volume.
-5. **Positive reply rate:** interested, soft and referral first replies over all sends to date; print the definition with the rate. Under 500 sends to date, report it and decide nothing. At 500 or more: under 1%, fix or stop (the sending setup first, then the copy, then the list); 1% to under 2%, no call; 2% to 5%, keep and improve; over 5%, scale. Against the reader's baseline if they set one.
-6. **Meetings booked** in the 7 days, per campaign. Say up to which date the meetings data runs.
-7. **Still waiting on a person:** interested replies (due the same day), referrals (due within 24 hours), hostile and unclear replies to read.
-8. **One keep, fix or stop question per campaign,** from the numbers above. The reader decides.
-
-### What you get back
-
-1. **Ask today**, at the top: every stop and pause question.
-2. **One table, one row per campaign:** sent in the 7 days, bounced, bounce rate, band, the 7 days before, direction; sends to date, replies to date, reply rate and the 200-sends flag; positive replies and positive rate; meetings booked.
-3. **Still waiting on a person.**
-4. **The keep, fix or stop question** per campaign.
-5. **What the data could not show.**
-
-### Checks before anything reaches a buyer
-
-- Every rate is over 7 days or to date, with its counts beside it; none from one day.
-- The bands as stated; exactly 5.00% is not over 5%.
-- Out-of-office and bounce messages are not counted as replies.
-- A positive rate under 500 sends is reported, not judged.
-- Nothing paused, changed or sent: each is a question to the reader.
-
-### Hands to
-
-- **The reader:** the stop and pause questions, today.
-- **02 next Monday:** the lists to re-verify.
-- **03 next Monday:** the copy to fix.
-- **04:** the replies still waiting.
+- **08:** the labels, for Wednesday's rates.
 
 ---
 
@@ -422,7 +438,7 @@ The day before each booked call. One page per call.
 ### What it reads
 
 - The booked call: who, when, the meeting type (discovery, demo or other), who attends from our side.
-- The reply that booked it (Job 04), and the deal's row and notes.
+- The reply that booked it (Job 05), and the deal's row and notes.
 - The account's row.
 - Public facts with sources: in real use a web search (what the company does, recent news), each with its link and the date read.
 - The profile: who buys (heading 3), why they buy and say no (6), facts copy may use (8), the voice (11).
@@ -501,7 +517,7 @@ After every sales call, the same day, while the notes are fresh: before the foll
 1. **The review:** the six fields (points with quotes, confidence, gap), the conflicts, the lines that matter, the deal read, five questions.
 2. **The follow-up:** A, B and C, each with its subject and when it is best.
 3. **CRM updates to consider**, as a list.
-4. **For Job 10:** the lines that matter, with names and companies removed.
+4. **For Job 09:** the lines that matter, with names and companies removed.
 
 ### Checks before anything reaches a buyer
 
@@ -515,123 +531,62 @@ After every sales call, the same day, while the notes are fresh: before the foll
 ### Hands to
 
 - **The reader's inbox:** the follow-up, sent by the reader.
-- **08:** the CRM updates, on Monday's change list.
-- **10:** the lines that matter, without names.
+- **01:** the CRM updates, on Monday's change list.
+- **09:** the lines that matter, without names.
 - **06:** the next call's prep starts from the five questions.
 
 ---
 
-## Job 08: Monday pipeline review
+## Job 08: Campaign health
 
 ### When to run it
 
-Every Monday morning, first, before the week's outbound. It reads; it changes nothing.
+Wednesday, once a week, on full 7-day windows. Never on one day's numbers.
 
 ### What it reads
 
-- A deals export from the CRM, one row per deal: name, owner, amount, stage, date it entered the stage, close date, last activity date, next step, contacts on the deal (names or a count), status, closed date.
-- Last Monday's export, if the reader kept it, for movement.
-- The profile's pipeline settings (heading 10): stage order, usual days in each stage, win probabilities and the quota only if the reader uses them, the owners, the limits.
-- The week's CRM update lists from Job 07.
+- The sending tool's export, per campaign per day: sent, bounced, opted out, for at least the 14 days before today.
+- The reply labels per campaign from Job 05: first replies by label to date and in the last 7 days, and what still waits on a person.
+- The meetings booked, with the campaign each came from.
+- The reader's baseline per campaign, if they set one.
 
 ### Steps
 
-1. **Settings.** Use heading 10. Frontal's default limits apply unless the reader set their own: quiet after 14 days, Red at 21 days quiet, parked past twice the usual days in the stage. Never assume a win probability, a quota or a coverage target the reader did not give.
-2. **For each open deal, count in days to today:** days quiet (since the last activity), days in its stage, days to the close date. Show the numbers.
-3. **Six flags:**
-   - **Gone quiet:** quiet 14 days or more.
-   - **Close date at risk:** the close date has passed, or it is within 7 days while the deal is quiet.
-   - **Parked:** more than twice the usual days in its stage.
-   - **One thread:** one contact on the deal. With only a count, say "engagement not verified".
-   - **No real plan:** the next step is blank, or vague ("follow up", "check in") with no named action.
-   - **Light for its stage:** only if the reader set a limit; otherwise "not available".
-4. **Colour:** **Red** at two or more flags, quiet 21 days or more, or a close date passed. **Yellow** at exactly one flag. **Green** otherwise.
-5. **The headline figures**, each "not available" with the reason when the data does not give it:
-   - open value and count;
-   - weighted value: each amount times its stage's probability, only with the reader's probabilities;
-   - coverage: open value over the period's quota, only with a quota;
-   - value in Red and in Yellow;
-   - movement since last week's export: new deals, won, lost, stage moves, amount and close date changes;
-   - closed in the last 7 days, won and lost.
-6. **One move per Red and Yellow deal:** what, the owner, and a date this week. For one thread, the title to bring in from heading 3: the person who signs when the only contact is the champion, the champion who will run it when the only contact signs.
-7. **The three moves that protect the most value:** the Red and Yellow deals with the largest amounts.
-8. **What the data could not show.**
-9. **CRM changes to consider:** one list (deal, field, new value, why), with the week's Job 07 updates added. Never made: the reader applies it.
+1. **The window:** the 7 days before today, today not counted, and the 7 days before that. Only campaigns that sent in the last 7 days.
+2. **Bounce rate per campaign:** bounced over sent in the 7 days, every bounce type, with the counts. The same for the 7 days before, and the direction.
+3. **The band:** under 2%, no flag. From 2% to 5%, ask the reader whether to pause and re-verify the list. Over 5% (exactly 5.00% is not over), ask the reader to stop the campaign today and re-verify its list before it sends again. Every pause and stop is the reader's, in the sending tool.
+4. **Replies to date:** first replies of every label except `ooo` and `bounce`, which are not replies. A campaign at 200 sends or more to date with replies under 1% is flagged, whatever its volume.
+5. **Positive reply rate:** interested, soft and referral first replies over all sends to date; print the definition with the rate. Under 500 sends to date, report it and decide nothing. At 500 or more: under 1%, fix or stop (the sending setup first, then the copy, then the list); 1% to under 2%, no call; 2% to 5%, keep and improve; over 5%, scale. Against the reader's baseline if they set one.
+6. **Meetings booked** in the 7 days, per campaign. Say up to which date the meetings data runs.
+7. **Still waiting on a person:** interested replies (due the same day), referrals (due within 24 hours), hostile and unclear replies to read.
+8. **One keep, fix or stop question per campaign,** from the numbers above. The reader decides.
 
 ### What you get back
 
-1. **The headline figures**, in one table.
-2. **Red, then Yellow:** deal, owner, amount, stage, the day counts, the flags, the move with owner and date.
-3. **Green**, one line each.
-4. **By stage:** count and value.
-5. **Closed in the last 7 days** and **movement since last week**.
-6. **The three moves.**
-7. **What the data could not show.**
-8. **CRM changes to consider.**
+1. **Ask today**, at the top: every stop and pause question.
+2. **One table, one row per campaign:** sent in the 7 days, bounced, bounce rate, band, the 7 days before, direction; sends to date, replies to date, reply rate and the 200-sends flag; positive replies and positive rate; meetings booked.
+3. **Still waiting on a person.**
+4. **The keep, fix or stop question** per campaign.
+5. **What the data could not show.**
 
 ### Checks before anything reaches a buyer
 
-- The sums hold: open value equals Red plus Yellow plus Green, and the stages add up to the open count.
-- Every flag shows the number behind it; every colour follows the rule.
-- No probability, quota or target the reader did not give.
-- Every move has an owner and a date.
-- No CRM change was made. Any note to a buyer that a move needs is a draft the owner sends.
+- Every rate is over 7 days or to date, with its counts beside it; none from one day.
+- The bands as stated; exactly 5.00% is not over 5%.
+- Out-of-office and bounce messages are not counted as replies.
+- A positive rate under 500 sends is reported, not judged.
+- Nothing paused, changed or sent: each is a question to the reader.
 
 ### Hands to
 
-- **The reader and the owners:** the moves.
-- **The CRM:** the change list, applied by the reader.
-- **09:** deals lost.
-- **06:** calls the moves set up.
+- **The reader:** the stop and pause questions, today.
+- **03 next Monday:** the lists to re-verify.
+- **04 next Monday:** the copy to fix.
+- **05:** the replies still waiting.
 
 ---
 
-## Job 09: Lost deals worth reopening
-
-### When to run it
-
-The first Monday of each month, after Job 08.
-
-### What it reads
-
-- A lost-deals export: deal, company, contact, owner, the date lost, the reason in the buyer's words.
-- What changed since: on the reader's side, the profile's heading 9 (a new capability, new proof, a fix for the exact objection); on theirs, dated public facts with links, found by web search in real use.
-- The do-not-contact list.
-- The profile: facts copy may use (heading 8), the voice (11).
-
-### Steps
-
-1. **The window:** deals lost 3 to 6 months before today, unless the reader names another. Show the days since lost for every deal.
-2. **The history** of each deal in the window: when it was lost and the reason, in their words.
-3. **What changed since the loss** that answers their objection, on their side or ours. Their side: only public facts with a date and a link. Our side: only what heading 9 says is live and may go in copy. Something only watched (a site visit, a tool seen in use) may rank a deal but never goes in the message.
-4. **Nothing changed, nothing drafted.** A note with no new reason is a check-in.
-5. **Check the contact and the company** against the do-not-contact list. Anyone who asked to stop is never written to.
-6. **The draft:** admits the time that has passed; names their objection in their own words; leads with the change in one line; ends on a very soft ask ("Worth another look?"). Any customer name, result or number only from heading 8, else [brackets]. A subject of 5 words or fewer, lower case. From the deal's owner.
-7. **Outside the window:** list the deal with its days and "too recent" or "too old", and any change found; draft nothing.
-
-### What you get back
-
-1. **Drafts:** deal, contact, the objection in their words, the change with its date and link, the note.
-2. **In the window, nothing changed:** deal, reason, "nothing drafted".
-3. **Outside the window:** deal, days since lost, too recent or too old, any change found.
-4. **Not to contact:** anyone on the do-not-contact list.
-
-### Checks before anything reaches a buyer
-
-- Only deals lost inside the window are drafted.
-- Every draft names a dated, sourced change that answers the objection.
-- No draft for a deal with nothing new, and none to anyone who asked to stop.
-- Nothing heading 9 marks not for copy.
-- The reader sends.
-
-### Hands to
-
-- **The reader's inbox:** the drafts, sent by the reader.
-- **08:** any deal that reopens.
-
----
-
-## Job 10: One post from the week's calls
+## Job 09: One post from the week's calls
 
 ### When to run it
 
@@ -679,3 +634,48 @@ Friday, after the sweep, if the reader wants a post. Optional: the week works wi
 
 - **The reader:** the post, posted by the reader.
 - **The profile:** the "no fact yet" questions; the reader adds each answer to heading 8, marked "yes" or "no".
+
+---
+
+## Job 10: Lost deals worth reopening
+
+### When to run it
+
+The first Monday of each month, after Job 01.
+
+### What it reads
+
+- A lost-deals export: deal, company, contact, owner, the date lost, the reason in the buyer's words.
+- What changed since: on the reader's side, the profile's heading 9 (a new capability, new proof, a fix for the exact objection); on theirs, dated public facts with links, found by web search in real use.
+- The do-not-contact list.
+- The profile: facts copy may use (heading 8), the voice (11).
+
+### Steps
+
+1. **The window:** deals lost 3 to 6 months before today, unless the reader names another. Show the days since lost for every deal.
+2. **The history** of each deal in the window: when it was lost and the reason, in their words.
+3. **What changed since the loss** that answers their objection, on their side or ours. Their side: only public facts with a date and a link. Our side: only what heading 9 says is live and may go in copy. Something only watched (a site visit, a tool seen in use) may rank a deal but never goes in the message.
+4. **Nothing changed, nothing drafted.** A note with no new reason is a check-in.
+5. **Check the contact and the company** against the do-not-contact list. Anyone who asked to stop is never written to.
+6. **The draft:** admits the time that has passed; names their objection in their own words; leads with the change in one line; ends on a very soft ask ("Worth another look?"). Any customer name, result or number only from heading 8, else [brackets]. A subject of 5 words or fewer, lower case. From the deal's owner.
+7. **Outside the window:** list the deal with its days and "too recent" or "too old", and any change found; draft nothing.
+
+### What you get back
+
+1. **Drafts:** deal, contact, the objection in their words, the change with its date and link, the note.
+2. **In the window, nothing changed:** deal, reason, "nothing drafted".
+3. **Outside the window:** deal, days since lost, too recent or too old, any change found.
+4. **Not to contact:** anyone on the do-not-contact list.
+
+### Checks before anything reaches a buyer
+
+- Only deals lost inside the window are drafted.
+- Every draft names a dated, sourced change that answers the objection.
+- No draft for a deal with nothing new, and none to anyone who asked to stop.
+- Nothing heading 9 marks not for copy.
+- The reader sends.
+
+### Hands to
+
+- **The reader's inbox:** the drafts, sent by the reader.
+- **01:** any deal that reopens.

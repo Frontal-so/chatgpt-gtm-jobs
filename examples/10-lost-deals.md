@@ -1,10 +1,10 @@
-# Job 09 on the practice company: lost deals worth reopening
+# Job 10 on the practice company: lost deals worth reopening
 
 > Illustrative target output, written by Frontal, not produced by ChatGPT. Practice company: fictional practice data. Use it to compare with the answer ChatGPT gives you in the GTM Practice project; a good answer can be worded differently and still pass every check at the end.
 
 ---
 
-**Practice:** Job 09, Monday 2 February 2026, the first Monday of February. Window: deals lost 3 to 6 months ago, from 3 August to 2 November 2025. Nine lost deals in the export.
+**Practice:** Job 10, Monday 2 February 2026, the first Monday of February. Window: deals lost 3 to 6 months ago, from 3 August to 2 November 2025. Nine lost deals in the export.
 
 ## 1. Draft
 
