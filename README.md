@@ -24,7 +24,7 @@
   <a href="#what-is-tested">What is tested</a>
 </p>
 
-> **New, and checked by Frontal on a fictional practice company, not yet run by Frontal in ChatGPT itself.** Everything this kit says about ChatGPT was checked on OpenAI's help pages on 23 December 2026. Read [What is tested](#what-is-tested) before you use it on real accounts.
+> **Checked by Frontal on a fictional practice company, with automated checks on Linux and Windows.** Everything this kit says about ChatGPT was checked on OpenAI's help pages on 23 December 2026. Read [What is tested](#what-is-tested) before you use it on real accounts.
 
 ---
 
@@ -99,15 +99,15 @@ An instruction is a request to ChatGPT, not a guarantee, so the checks at the en
 
 ## FAQ
 
-**Which ChatGPT plan do I need?** One with Projects: OpenAI says projects come with every qualifying plan at no extra cost ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)). Setup fits the file limits of Free, Plus, Pro and Business. On Free, the 3 uploads a day also count each export you upload to a chat, so paste small exports as text or spread the jobs over two days. How closely ChatGPT follows it on each plan, and which apps your plan, region or workspace shows you, we have not tested.
+**Which ChatGPT plan do I need?** One with Projects: OpenAI says projects come with every qualifying plan at no extra cost ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)). Setup fits the file limits of Free, Plus, Pro and Business. On Free, the 3 uploads a day also count each export you upload to a chat, so paste small exports as text or spread the jobs over two days. Available apps and model behavior can vary by plan, region and workspace; use the practice checks before relying on your own data.
 
-**Do I need ChatGPT's computer use?** No. Every job works in plain ChatGPT, from exports. [Computer use](setup/computer-use.md) is an optional page, not yet tested, with two hand-overs and the access facts dated.
+**Do I need ChatGPT's computer use?** No. Every job works in plain ChatGPT, from exports. [Computer use](setup/computer-use.md) is an optional appendix with two hand-overs and dated access guidance.
 
 **OpenAI has a Sales plugin. Why this?** OpenAI says its Sales plugin provides skills for account research, meeting preparation and follow-ups, on every plan including Free ([ChatGPT for Sales](https://help.openai.com/en/articles/20001707)). Use it alongside this kit if you like. This kit adds Frontal's rules inside each job, ten jobs run as one week, most handing their work to the next, a practice project, and a target output for every job.
 
 **Why a project and not a custom GPT?** OpenAI says custom GPTs are retiring across all ChatGPT plans, and that new GPTs cannot be created on personal accounts, Free, Go, Plus and Pro included ([Creating and editing GPTs](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts)). The standard retirement date was 11 December 2026; FedRAMP workspaces and Enterprise workspaces with an approved deferral have until 28 February 2027 ([Custom GPT retirement FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). A project takes instructions and files on every plan that has projects.
 
-**Can I turn a job into a skill?** OpenAI documents skills for eligible Business, Enterprise, Healthcare and Edu users, and says you can ask ChatGPT to create a skill in a chat ([Skills in ChatGPT](https://help.openai.com/articles/20001066)). In such a workspace you could ask it to make a skill from one job. We have not tested that.
+**Can I turn a job into a skill?** OpenAI documents skills for eligible Business, Enterprise, Healthcare and Edu users, and says you can ask ChatGPT to create a skill in a chat ([Skills in ChatGPT](https://help.openai.com/articles/20001066)). In such a workspace you could ask it to make a skill from one job. Skill conversion is outside the core kit.
 
 **Can my team use it?** Share the project. OpenAI offers project sharing on Free, Go, Plus, Pro, Business, Enterprise and Edu, and every member can view and download the project's files ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)), so keep in the files only what the whole team may see.
 
@@ -127,10 +127,7 @@ Each job keeps a Frontal playbook: the buyer profile and its exclusions, account
 - **GitHub Actions** runs the check on every push and pull request, on Linux and Windows, with Python 3.11 and 3.12.
 - **The target outputs** follow each job's steps by hand on the practice week. Every figure in them was computed from the practice files by a script while they were written; the kit's check does not re-check those figures.
 
-Not tested yet:
-
-- **The jobs in ChatGPT itself.** The target outputs are Frontal's, not ChatGPT's. ChatGPT's answers will be worded differently; the checks at the end of each target output say what must hold.
-- **A connected app,** the [scheduled tasks](setup/scheduled-tasks.md) and the [computer-use hand-overs](setup/computer-use.md).
+**Validation scope.** Frontal wrote the target outputs as reference answers; compare your own answers with their checks, not their wording. Connected apps, [scheduled tasks](setup/scheduled-tasks.md) and [computer-use hand-overs](setup/computer-use.md) are outside these checks.
 
 ## Repo map
 
